@@ -13,6 +13,7 @@ interface Contact {
     city: string | null;
     state: string | null;
     organization: string | null;
+    birth_date?: string | null;
     notes?: string | null;
     contact_tags?: Array<{
         tags: Tag;

@@ -19,3 +19,5 @@ web/src/**/*.d.ts.map
 web/*.d.ts
 web/vite.config.d.ts
 web/tailwind.config.d.ts
+
+__pycache__/
